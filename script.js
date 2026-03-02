@@ -4,14 +4,13 @@
 // 🚨 [중요] 1단계에서 복사한 본인의 키값으로 아래 내용을 바꿔주세요!
 // =========================================================
 const firebaseConfig = {
-  apiKey: "AIzaSyD4m17c3vdKM4p1c0sp0CJ6fetUwf5A0xA",
-  authDomain: "pharmacy-sch-251127.firebaseapp.com",
-  projectId: "pharmacy-sch-251127",
-  storageBucket: "pharmacy-sch-251127.firebasestorage.app",
-  messagingSenderId: "1028219799154",
-  appId: "1:1028219799154:web:669dc1a10e7a1f5f8f64eb"
+  apiKey: "AIzaSyAeilYiuqhjkJxvuFNMYkWLlTiy07qcXQs",
+  authDomain: "sch26-4e12e.firebaseapp.com",
+  projectId: "sch26-4e12e",
+  storageBucket: "sch26-4e12e.firebasestorage.app",
+  messagingSenderId: "915095509110",
+  appId: "1:915095509110:web:060bcb1fa6a7d2a4b4a757"
 };
-
 
 
 // --- 파이어베이스 초기화 ---
@@ -994,4 +993,5 @@ function permanentDeleteEmployee(id) {
     }
 }
 // ★ 앱 시작 시 실행
+
 loadConfig();
